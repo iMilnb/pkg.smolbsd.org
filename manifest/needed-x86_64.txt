@@ -62,7 +62,7 @@ hsetroot-1.0.5nb3.tgz	12788
 htop-3.5.1.tgz	105856
 hunspell-1.7.3.tgz	324172
 hunspell-en_US-20060207.tgz	212548
-i3-4.25.1nb1.tgz	1018668
+i3-4.25.1nb1.tgz	1018508
 i3lock-2.16nb1.tgz	33436
 i3status-2.15nb3.tgz	52952
 icu-78.3.tgz	20108612
@@ -139,14 +139,14 @@ oniguruma-6.9.10.tgz	197576
 openssl-3.6.5.tgz	5759520
 opusfile-0.12nb3.tgz	70904
 p11-kit-0.26.5.tgz	832152
-p5-AnyEvent-7.17nb7.tgz	222360
+p5-AnyEvent-7.17nb7.tgz	222392
 p5-AnyEvent-I3-0.19nb2.tgz	10600
 p5-Async-Interrupt-1.26nb7.tgz	25148
 p5-Canary-Stability-2013nb7.tgz	7648
 p5-EV-4.37nb1.tgz	158976
 p5-Guard-1.023nb12.tgz	12044
 p5-JSON-4.11nb1.tgz	44620
-p5-JSON-XS-4.05.tgz	60124
+p5-JSON-XS-4.06.tgz	60372
 p5-Net-SSLeay-1.96nb1.tgz	242916
 p5-Types-Serialiser-1.01nb6.tgz	9040
 p5-common-sense-3.75nb7.tgz	10976
@@ -200,7 +200,7 @@ vim-share-9.2.1316.tgz	6061924
 w3m-0.5.6nb3.tgz	889368
 wayland-1.25.0.tgz	148288
 wayland-protocols-1.49.tgz	135888
-webkit-gtk-2.36.8nb33.tgz	21051064
+webkit-gtk-2.36.8nb33.tgz	21041180
 wmctrl-1.07nb9.tgz	18648
 woff2-1.0.2nb3.tgz	50788
 xcb-util-0.4.1.tgz	14704
