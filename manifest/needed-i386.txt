@@ -1,5 +1,5 @@
 # pkg.smolbsd.org manifest - pkgsrc 11.0 / i386
-# 76 seeds -> 217 packages, 1795 MB compressed
+# 77 seeds -> 218 packages, 1795 MB compressed
 Inter-UI-3.19.tgz	2937620
 JetBrainsMono-ttf-2.242.tgz	540928
 LuaJIT2-2.1.1713773202nb1.tgz	436252
@@ -135,6 +135,7 @@ nerd-fonts-Symbols-3.5.1.tgz	2358804
 nettle-4.0.tgz	2374004
 nghttp2-1.70.0.tgz	168216
 nginx-1.30.7.tgz	494220
+nitro-0.5.tgz	27456
 oniguruma-6.9.10.tgz	203360
 openssl-3.6.5.tgz	5138572
 opusfile-0.12nb3.tgz	76640
