@@ -1,5 +1,5 @@
 # pkg.smolbsd.org manifest - pkgsrc 11.0 / aarch64
-# 77 seeds -> 219 packages, 2187 MB compressed
+# 76 seeds -> 208 packages, 2177 MB compressed
 Inter-UI-3.19.tgz	5636582
 JetBrainsMono-ttf-2.242.tgz	2712373
 LuaJIT2-2.1.1713773202nb1.tgz	992816
@@ -90,7 +90,6 @@ libgpg-error-1.61.tgz	512627
 libidn-1.42.tgz	282221
 libidn2-2.3.7.tgz	325353
 libjpeg-turbo-3.2.0nb2.tgz	1522208
-libmpack-1.0.5.tgz	100636
 libnotify-0.8.4nb7.tgz	52637
 libogg-1.3.6.tgz	236458
 libopus-1.6.1nb1.tgz	567774
@@ -114,13 +113,7 @@ libxml2-2.15.4.tgz	1438001
 libxslt-1.1.45.tgz	485740
 lsd-1.2.0.tgz	1399856
 lua51-5.1.5nb3.tgz	400724
-lua51-BitOp-1.0.2nb1.tgz	23060
-lua51-compat53-0.10.tgz	47063
 lua51-filesystem-1.9.0.tgz	11909
-lua51-inspect-3.1.3.tgz	4589
-lua51-lpeg-1.1.0nb2.tgz	56302
-lua51-luv-1.43.0.0nb1.tgz	126087
-lua51-mpack-1.0.8.tgz	15742
 lua54-5.4.9.tgz	552870
 luakit-2.3.3nb26.tgz	657651
 lz4-1.10.0.tgz	315192
@@ -129,7 +122,6 @@ maim-5.8.0nb6.tgz	98698
 mozilla-rootcerts-1.1.20260908nb2.tgz	555523
 mpdecimal-4.0.1.tgz	241256
 mpg123-1.33.7.tgz	544489
-neovim-0.12.5.tgz	9662131
 nerd-fonts-JetBrainsMono-3.5.1.tgz	134035027
 nerd-fonts-Symbols-3.5.1.tgz	3054718
 nettle-4.0.tgz	12589983
@@ -191,11 +183,8 @@ starship-1.26.0nb1.tgz	4705738
 startup-notification-0.12nb3.tgz	62925
 tiff-4.7.2.tgz	1968371
 tmux-3.6b.tgz	525166
-tree-sitter-0.27.0.tgz	251430
 ttmkfdir2-20021109nb9.tgz	44561
-unibilium-2.1.1nb1.tgz	81238
 urbanterror-4.3.4.tgz	1467450922
-utf8proc-2.11.3.tgz	182464
 vim-9.2.1316.tgz	2022663
 vim-share-9.2.1316.tgz	9076988
 w3m-0.5.6nb3.tgz	1281022

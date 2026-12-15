@@ -1,5 +1,5 @@
 # pkg.smolbsd.org manifest - pkgsrc 11.0 / x86_64
-# 77 seeds -> 219 packages, 1815 MB compressed
+# 76 seeds -> 208 packages, 1808 MB compressed
 Inter-UI-3.19.tgz	2943604
 JetBrainsMono-ttf-2.242.tgz	540492
 LuaJIT2-2.1.1713773202nb1.tgz	390320
@@ -13,7 +13,7 @@ boehm-gc-8.2.12.tgz	253560
 brotli-1.2.1.tgz	322928
 btop-1.4.7.tgz	519796
 ca-certificates-20260601nb1.tgz	135376
-caddy-2.11.3nb8.tgz	30569236
+caddy-2.11.3nb9.tgz	30584440
 cairo-1.18.4nb4.tgz	607084
 check-0.15.2.tgz	72132
 clipit-1.4.5nb18.tgz	58668
@@ -33,11 +33,11 @@ fluxbox-1.3.7nb10.tgz	628308
 fontconfig-2.18.4.tgz	210780
 freetype2-2.14.3.tgz	544240
 fribidi-1.0.18.tgz	57336
-fzf-0.74.4nb2.tgz	3829144
+fzf-0.74.4nb3.tgz	3830064
 gcc12-12.5.0nb3.tgz	94766976
 gcc14-libs-14.3.0nb4.tgz	9323096
 gdk-pixbuf2-2.44.8nb1.tgz	499596
-gh-2.89.0nb10.tgz	22833884
+gh-2.89.0nb11.tgz	22855364
 giflib-6.1.3.tgz	26692
 git-base-2.55.0nb1.tgz	7271768
 glew-2.3.1.tgz	449244
@@ -90,7 +90,6 @@ libgpg-error-1.61.tgz	268436
 libidn-1.42.tgz	155600
 libidn2-2.3.7.tgz	148596
 libjpeg-turbo-3.2.0nb2.tgz	523716
-libmpack-1.0.5.tgz	51384
 libnotify-0.8.4nb7.tgz	39392
 libogg-1.3.6.tgz	197188
 libopus-1.6.1nb1.tgz	286368
@@ -112,15 +111,9 @@ libwebsockets-4.3.3nb1.tgz	446976
 libxkbcommon-1.13.2.tgz	275184
 libxml2-2.15.4.tgz	709376
 libxslt-1.1.45.tgz	268024
-lsd-1.2.0.tgz	1169524
+lsd-1.2.0.tgz	1170060
 lua51-5.1.5nb3.tgz	217308
-lua51-BitOp-1.0.2nb1.tgz	18436
-lua51-compat53-0.10.tgz	32716
 lua51-filesystem-1.9.0.tgz	8384
-lua51-inspect-3.1.3.tgz	4288
-lua51-lpeg-1.1.0nb2.tgz	45492
-lua51-luv-1.43.0.0nb1.tgz	50620
-lua51-mpack-1.0.8.tgz	11504
 lua54-5.4.9.tgz	297056
 luakit-2.3.3nb26.tgz	447352
 lz4-1.10.0.tgz	138672
@@ -129,12 +122,11 @@ maim-5.8.0nb6.tgz	79564
 mozilla-rootcerts-1.1.20260908nb2.tgz	455824
 mpdecimal-4.0.1.tgz	117652
 mpg123-1.33.7.tgz	375256
-neovim-0.12.5.tgz	6811824
 nerd-fonts-JetBrainsMono-3.5.1.tgz	9283952
 nerd-fonts-Symbols-3.5.1.tgz	2358300
 nettle-4.0.tgz	2492084
 nghttp2-1.70.0.tgz	159588
-nginx-1.30.7.tgz	466788
+nginx-1.30.9.tgz	466944
 nitro-0.5.tgz	27588
 oniguruma-6.9.10.tgz	197576
 openssl-3.6.5.tgz	5759520
@@ -191,11 +183,8 @@ starship-1.26.0nb1.tgz	3609484
 startup-notification-0.12nb3.tgz	41152
 tiff-4.7.2.tgz	1175008
 tmux-3.6b.tgz	415940
-tree-sitter-0.27.0.tgz	125744
 ttmkfdir2-20021109nb9.tgz	37852
-unibilium-2.1.1nb1.tgz	43600
 urbanterror-4.3.4.tgz	1447605672
-utf8proc-2.11.3.tgz	62392
 vim-9.2.1316.tgz	1645448
 vim-share-9.2.1316.tgz	6061924
 w3m-0.5.6nb3.tgz	889368
