@@ -147,9 +147,9 @@ p7zip-16.02nb2.tgz	579440
 pango-1.58.2nb1.tgz	430472
 pcre2-10.49.tgz	888328
 perl-5.44.0nb2.tgz	12894556
-php84-8.4.28.tgz	9737548
-php84-curl-8.4.28nb28.tgz	48220
-php84-mbstring-8.4.28nb1.tgz	806496
+php84-8.4.29.tgz	9744660
+php84-curl-8.4.29nb28.tgz	48292
+php84-mbstring-8.4.29nb1.tgz	803712
 picom-11.2nb2.tgz	221352
 pkg-config-0.29.2nb2.tgz	184328
 pkg_install-20260227.tgz	309720
